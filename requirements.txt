@@ -1,0 +1,15 @@
+torch>=2.0.0
+torchvision
+numpy
+scikit-learn
+matplotlib
+tqdm
+h5py
+pandas
+scipy
+pyyaml
+tensorboard
+ipython
+opencv-python
+fvcore
+torchprofile
