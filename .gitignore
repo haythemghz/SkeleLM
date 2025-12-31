@@ -1,5 +1,6 @@
-# LaTeX
+# SkeleLM Codebase Only
 docs/
+experiments/
 *.tex
 *.bib
 *.pdf
